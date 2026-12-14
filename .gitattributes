@@ -1,0 +1,3 @@
+# Batchfiler maste ha CRLF for att goto/call ska fungera i cmd
+*.bat text eol=crlf
+*.cmd text eol=crlf
