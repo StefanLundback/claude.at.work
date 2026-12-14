@@ -618,3 +618,5 @@ rem ==================================================================
 rem  Data. Rader har laggs till av programmet; den senaste galler.
 rem ==================================================================
 #LISTA;Theo|Stefan|Pia|Mona|Linus|Josa|Ella|Birgit|Alice
+#PLAN 2026;Theo|Stefan|Pia|Mona|Linus|Josa|Ella|Birgit|Alice;0,1,2,3,4,5,6,7
+#AR 2026;Alice|Theo|Stefan|Birgit|Pia|Ella|Mona|Josa|Linus
